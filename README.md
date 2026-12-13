@@ -1,8 +1,8 @@
 2D Game Controls:
-A key = Left
-D key = Right
-Spacebar = Jump
-Enter key = fire projectile
+- A key = Left
+- D key = Right
+- Spacebar = Jump
+- Enter key = fire projectile
 
 - Collect all of the presents and defeat the enemies to win!
 - Walk over the candy cane checkpoints to set your spawnpoint
